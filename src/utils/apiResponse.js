@@ -1,0 +1,3 @@
+export const ok = (res, message, data = {}) => res.status(200).json({ success: true, message, data, error: null });
+export const created = (res, message, data = {}) => res.status(201).json({ success: true, message, data, error: null });
+export const fail = (res, status, message, code = 'ERROR', details = '') => res.status(status).json({ success: false, message, data: null, error: { code, details } });
